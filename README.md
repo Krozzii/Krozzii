@@ -14,7 +14,7 @@ An original narrative universe exploring desire, freedom, choices and meaning th
 
 *Todo destino comienza con un deseo.*
 
-**[Cosmology Engine](https://github.com/Krozzii/cosmology-engine)**<br>
+**[Continuum](https://github.com/Krozzii/cosmology-engine)**<br>
 Continuum is an open-source, local-first atlas for creating and exploring fictional worlds and cosmologies.
 
 ## 02 / Practice
