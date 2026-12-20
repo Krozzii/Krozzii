@@ -1,0 +1,19 @@
+<svg width="1200" height="420" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Krozzii — personal archive</title>
+<desc id="desc">A monochrome editorial masthead with layered pages and an ink-like stroke.</desc>
+<rect width="1200" height="420" fill="#0d0d0d"/>
+<rect x="24" y="24" width="1152" height="372" fill="none" stroke="#777" stroke-width="1"/>
+<path d="M60 76H690 M60 338H690" fill="none" stroke="#6d6d6d" stroke-width="1"/>
+<text x="60" y="57" fill="#aaa" font-family="monospace" font-size="18" letter-spacing="3">PERSONAL ARCHIVE</text>
+<text x="690" y="57" text-anchor="end" fill="#aaa" font-family="monospace" font-size="18" letter-spacing="2">01 / K</text>
+<text x="54" y="221" fill="#f1f1ef" font-family="Georgia, serif" font-size="132" letter-spacing="-4">Krozzii</text>
+<text x="61" y="275" fill="#c8c8c8" font-family="monospace" font-size="21" letter-spacing="3">WORLDS / SYSTEMS / IDEAS</text>
+<text x="61" y="369" fill="#a9a9a9" font-family="Georgia, serif" font-size="21" font-style="italic">An independent creative practice</text>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M818 96 L1044 78 L1090 297 L862 321 Z M844 110 L1082 106 L1074 302 L837 296 Z" fill="none" stroke="#777" stroke-width="1.5"/>
+<path d="M873 144 L1002 135 M878 168 L985 161 M884 192 L964 187 M892 216 L945 213" fill="none" stroke="#626262" stroke-width="1"/>
+<path d="M824 299 C894 265 987 190 1086 112 C1003 186 909 271 839 309 Z" fill="#dedede"/>
+<path d="M829 314 C905 278 1002 193 1094 116 M818 286 L850 269 M821 277 L844 264 M844 324 L875 309" fill="none" stroke="#aaa" stroke-width="1"/>
+</g>
+<text x="1134" y="369" text-anchor="end" fill="#aaa" font-family="monospace" font-size="16" letter-spacing="2">INK / STRUCTURE / IMAGINATION</text>
+</svg>
