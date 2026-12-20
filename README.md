@@ -3,7 +3,7 @@
 <p align="center"><strong>Creative Director &amp; Independent Creator</strong><br>
 Building worlds, systems and ideas.</p>
 
-> I was born to write.<br>Quiet minds build the most chaotic realities.
+> I was born to design.<br>Quiet minds build the most chaotic realities.
 
 I work across narrative, research, technology and art direction, connecting ideas to worlds, systems and experiences.
 
