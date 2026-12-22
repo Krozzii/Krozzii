@@ -28,8 +28,8 @@ An original literary work and narrative universe exploring choice, freedom, huma
 <em>Todo destino comienza con un deseo.</em>
 </td>
 <td width="50%" valign=top>
-<a href="https://github.com/Krozzii/cosmology-engine"><img src="continuum.png" alt="Planets and galaxies in a monochrome cosmic illustration" width="100%"></a>
-<br><strong><a href="https://github.com/Krozzii/cosmology-engine">Continuum</a></strong><br>
+<a href="https://github.com/Krozzii/Continuum"><img src="continuum.png" alt="Planets and galaxies in a monochrome cosmic illustration" width="100%"></a>
+<br><strong><a href="https://github.com/Krozzii/Continuum">Continuum</a></strong><br>
 An open-source, local-first atlas for creating and exploring fictional worlds and cosmologies.
 </td>
 </tr>
